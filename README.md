@@ -33,6 +33,46 @@ This repository contains the original FinRL library for education, benchmarking,
 
 For the next-generation AI-native and production-oriented trading stack, please visit **[FinRL-X / FinRL-Trading](https://github.com/AI4Finance-Foundation/FinRL-Trading)**.
 
+## 本 fork：Real vs Synthetic 資料 PPO 實驗
+
+比較「純真實資料」vs「真實+合成資料」（CN-Diff、NS-Diff、Time-Diff 6組）訓練出來的 PPO agent，在 walk-forward 窗口上的績效差異。
+
+**這次已經跑完的結果**（window 008~017，9個模型比較）已經包含在這個 repo 裡，clone 下來可以直接看圖，不用重新訓練。
+
+### 環境設定
+
+1. Clone 這個 repo：
+   ```bash
+   git clone git@github.com:Karlaaaaa1212/FinRL_Exp.git
+   # 或用 HTTPS: git clone https://github.com/Karlaaaaa1212/FinRL_Exp.git
+   cd FinRL_Exp
+   ```
+
+2. 下載合成資料（`data/synthetic`，約3GB，沒放進 git）：
+   雲端連結：**[TODO：貼上 Google Drive 連結]**
+
+   下載後解壓到 repo 底下的 `data/synthetic/`，讓路徑長這樣：
+   ```
+   FinRL_Exp/
+     data/
+       synthetic/
+         chosen_10/
+           500path/
+           50path/
+   ```
+
+3. 安裝套件、註冊 Jupyter kernel：
+   ```bash
+   pip install -r requirements.txt
+   python -m ipykernel install --user --name finrl
+   ```
+
+### 看結果
+
+打開 `notebooks/compare_500path_synthetic_models.ipynb`，Kernel 選 `finrl`：
+- 只想看圖：直接跑 **Step 1a**（共用設定）→ **Step 2**（結果圖），這次的結果已經在 repo 的 `results/` 裡了，不用重新訓練
+- 想自己重新跑訓練：跑完 Step 1a 後執行 **Step 1c**（啟動訓練，會在背景跑，不會卡住 notebook），可以用 **Step 1b** 隨時查看進度。注意目前只跑 window 008~017（10個窗口）——TimeDiff 的合成資料只涵蓋 2020 年之後，更早的窗口會因為抓不到訓練資料而報錯，notebook 裡有寫原因
+
 ## FinRL Ecosystem Roadmap
 
 | Generation | Positioning | Target Users | Repository | Description |
