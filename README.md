@@ -49,9 +49,13 @@ For the next-generation AI-native and production-oriented trading stack, please 
    ```
 
 2. 下載合成資料（`data/synthetic`，約3GB，沒放進 git）：
-   雲端連結：**[TODO：貼上 Google Drive 連結]**
+   雲端連結：**[finrl_synthetic_data_20260824.tar.gz](https://drive.google.com/file/d/1lcg-UCxFBSkx8e6P2MzjZ1Az9_Yc1A-_/view?usp=sharing)**（1.3GB 壓縮檔）
 
-   下載後解壓到 repo 底下的 `data/synthetic/`，讓路徑長這樣：
+   下載後解壓到 repo 的 `data/` 底下（壓縮檔裡就是 `synthetic/` 資料夾本身）：
+   ```bash
+   tar -xzf finrl_synthetic_data_20260824.tar.gz -C data/
+   ```
+   解壓後路徑長這樣：
    ```
    FinRL_Exp/
      data/
