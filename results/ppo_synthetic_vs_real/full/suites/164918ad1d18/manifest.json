@@ -1,0 +1,314 @@
+{
+  "combined_artifacts": {
+    "aggregate_summary": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/suites/164918ad1d18/aggregate_summary.csv",
+    "continuous_daily_returns": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/suites/164918ad1d18/continuous_daily_returns.csv",
+    "continuous_equity_curves": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/suites/164918ad1d18/continuous_equity_curves.csv",
+    "continuous_evaluation_timings": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/suites/164918ad1d18/continuous_evaluation_timings.csv",
+    "continuous_metrics": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/suites/164918ad1d18/continuous_metrics.csv",
+    "continuous_portfolio_weights": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/suites/164918ad1d18/continuous_portfolio_weights.csv",
+    "continuous_window_metrics": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/suites/164918ad1d18/continuous_window_metrics.csv",
+    "paired_deltas": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/suites/164918ad1d18/paired_deltas.csv",
+    "test_metrics": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/suites/164918ad1d18/test_metrics.csv",
+    "window_transition_log": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/suites/164918ad1d18/window_transition_log.csv"
+  },
+  "config": {
+    "active_ticker_groups": [
+      "chosen_10"
+    ],
+    "artifact_dir": "results/ppo_synthetic_vs_real",
+    "device": "cpu",
+    "evaluation_modes": [
+      "independent",
+      "continuous"
+    ],
+    "initial_amount": 100000,
+    "max_synthetic_validation_paths": 3,
+    "max_train_evaluation_paths": 3,
+    "real_data_glob": "data/real/*.csv",
+    "reward_scaling": 100,
+    "rolling_schedule": {
+      "include_partial_final_test": true,
+      "name": "wf_504_126_63",
+      "step_days": 63,
+      "test_days": 63,
+      "train_days": 504,
+      "validation_days": 126
+    },
+    "run_modes": {
+      "full": {
+        "commissions": {
+          "no_fee": 0.0,
+          "with_fee": 0.0025
+        },
+        "eval_freq": 20000,
+        "seeds": [
+          0
+        ],
+        "total_timesteps": 200000
+      },
+      "smoke": {
+        "commissions": {
+          "with_fee": 0.0025
+        },
+        "eval_freq": 2048,
+        "seeds": [
+          0,
+          1
+        ],
+        "total_timesteps": 4096
+      }
+    },
+    "synthetic_datasets": {
+      "chosen_10": "500path",
+      "tech_5": "oneshot_max_252x252__20240101_20241231__v1"
+    },
+    "synthetic_model_labels": {
+      "armd__single_path": "ARMD (single path)",
+      "armd_direct_adjusted_hlc": "ARMD (Direct)",
+      "armd_returns_reconstructed_adjusted_hlc": "ARMD (Returns)",
+      "cndiff__500_paths": "CN-Diff (500 paths)",
+      "cndiff__50_paths": "CN-Diff (50 paths)",
+      "dva__3_paths": "DVA (3 paths)",
+      "dva__50_paths": "DVA (50 paths)",
+      "dva__mean_of_50_paths": "DVA (mean of 50 paths)",
+      "nsdiff_500_paths": "NS-Diff (500 paths)",
+      "nsdiff__50_paths": "NS-Diff (50 paths)",
+      "timediff__50_paths": "Time-Diff (50 paths)",
+      "timediff_two__500_paths": "Time-Diff (TWO, 500 paths)",
+      "timediff_two_knob3__500_paths": "Time-Diff (TWO, knob-3, 500 paths)",
+      "timediff_two_knob3_w5__500_paths": "Time-Diff (TWO, knob-3 w5, 500 paths, clipped)",
+      "timediff_two_v__500_paths": "Time-Diff (TWO_v, 500 paths, clipped)",
+      "timediff_two_v_knob3__500_paths": "Time-Diff (TWO_v, knob-3, 500 paths, clipped)",
+      "timediff_two_v_knob3_w5__500_paths": "Time-Diff (TWO_v, knob-3 w5, 500 paths, clipped)"
+    },
+    "synthetic_root": "data/synthetic",
+    "ticker_groups": {
+      "chosen_10": [
+        "AAPL",
+        "AMGN",
+        "CRM",
+        "CSCO",
+        "IBM",
+        "INTC",
+        "MSFT",
+        "NKE",
+        "VZ",
+        "WMT"
+      ],
+      "tech_5": [
+        "AAPL",
+        "AMZN",
+        "GOOGL",
+        "MSFT",
+        "NVDA"
+      ]
+    },
+    "time_splits": [],
+    "time_window": 50
+  },
+  "created_at_utc": "2026-08-24T12:59:57.992741+00:00",
+  "mode": "full",
+  "suite_id": "164918ad1d18",
+  "windows": [
+    {
+      "case_id": "wf_504_126_63_008__test_20220706_20221003::chosen_10",
+      "experiment_id": "532eae2d2d01",
+      "experiment_root": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/wf_504_126_63_008__test_20220706_20221003/chosen_10/532eae2d2d01",
+      "synthetic_dataset_id": "500path",
+      "ticker_group": "chosen_10",
+      "tickers": [
+        "AAPL",
+        "AMGN",
+        "CRM",
+        "CSCO",
+        "IBM",
+        "INTC",
+        "MSFT",
+        "NKE",
+        "VZ",
+        "WMT"
+      ],
+      "window_id": "wf_504_126_63_008__test_20220706_20221003"
+    },
+    {
+      "case_id": "wf_504_126_63_009__test_20221004_20230103::chosen_10",
+      "experiment_id": "de863f90a235",
+      "experiment_root": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/wf_504_126_63_009__test_20221004_20230103/chosen_10/de863f90a235",
+      "synthetic_dataset_id": "500path",
+      "ticker_group": "chosen_10",
+      "tickers": [
+        "AAPL",
+        "AMGN",
+        "CRM",
+        "CSCO",
+        "IBM",
+        "INTC",
+        "MSFT",
+        "NKE",
+        "VZ",
+        "WMT"
+      ],
+      "window_id": "wf_504_126_63_009__test_20221004_20230103"
+    },
+    {
+      "case_id": "wf_504_126_63_010__test_20230104_20230404::chosen_10",
+      "experiment_id": "76e2a3361fb7",
+      "experiment_root": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/wf_504_126_63_010__test_20230104_20230404/chosen_10/76e2a3361fb7",
+      "synthetic_dataset_id": "500path",
+      "ticker_group": "chosen_10",
+      "tickers": [
+        "AAPL",
+        "AMGN",
+        "CRM",
+        "CSCO",
+        "IBM",
+        "INTC",
+        "MSFT",
+        "NKE",
+        "VZ",
+        "WMT"
+      ],
+      "window_id": "wf_504_126_63_010__test_20230104_20230404"
+    },
+    {
+      "case_id": "wf_504_126_63_011__test_20230405_20230706::chosen_10",
+      "experiment_id": "9b15567d7b6e",
+      "experiment_root": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/wf_504_126_63_011__test_20230405_20230706/chosen_10/9b15567d7b6e",
+      "synthetic_dataset_id": "500path",
+      "ticker_group": "chosen_10",
+      "tickers": [
+        "AAPL",
+        "AMGN",
+        "CRM",
+        "CSCO",
+        "IBM",
+        "INTC",
+        "MSFT",
+        "NKE",
+        "VZ",
+        "WMT"
+      ],
+      "window_id": "wf_504_126_63_011__test_20230405_20230706"
+    },
+    {
+      "case_id": "wf_504_126_63_012__test_20230707_20231004::chosen_10",
+      "experiment_id": "cbaac616a5ff",
+      "experiment_root": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/wf_504_126_63_012__test_20230707_20231004/chosen_10/cbaac616a5ff",
+      "synthetic_dataset_id": "500path",
+      "ticker_group": "chosen_10",
+      "tickers": [
+        "AAPL",
+        "AMGN",
+        "CRM",
+        "CSCO",
+        "IBM",
+        "INTC",
+        "MSFT",
+        "NKE",
+        "VZ",
+        "WMT"
+      ],
+      "window_id": "wf_504_126_63_012__test_20230707_20231004"
+    },
+    {
+      "case_id": "wf_504_126_63_013__test_20231005_20240104::chosen_10",
+      "experiment_id": "66b83324f8cc",
+      "experiment_root": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/wf_504_126_63_013__test_20231005_20240104/chosen_10/66b83324f8cc",
+      "synthetic_dataset_id": "500path",
+      "ticker_group": "chosen_10",
+      "tickers": [
+        "AAPL",
+        "AMGN",
+        "CRM",
+        "CSCO",
+        "IBM",
+        "INTC",
+        "MSFT",
+        "NKE",
+        "VZ",
+        "WMT"
+      ],
+      "window_id": "wf_504_126_63_013__test_20231005_20240104"
+    },
+    {
+      "case_id": "wf_504_126_63_014__test_20240105_20240405::chosen_10",
+      "experiment_id": "e79abb021dd6",
+      "experiment_root": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/wf_504_126_63_014__test_20240105_20240405/chosen_10/e79abb021dd6",
+      "synthetic_dataset_id": "500path",
+      "ticker_group": "chosen_10",
+      "tickers": [
+        "AAPL",
+        "AMGN",
+        "CRM",
+        "CSCO",
+        "IBM",
+        "INTC",
+        "MSFT",
+        "NKE",
+        "VZ",
+        "WMT"
+      ],
+      "window_id": "wf_504_126_63_014__test_20240105_20240405"
+    },
+    {
+      "case_id": "wf_504_126_63_015__test_20240408_20240708::chosen_10",
+      "experiment_id": "096c9861bc32",
+      "experiment_root": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/wf_504_126_63_015__test_20240408_20240708/chosen_10/096c9861bc32",
+      "synthetic_dataset_id": "500path",
+      "ticker_group": "chosen_10",
+      "tickers": [
+        "AAPL",
+        "AMGN",
+        "CRM",
+        "CSCO",
+        "IBM",
+        "INTC",
+        "MSFT",
+        "NKE",
+        "VZ",
+        "WMT"
+      ],
+      "window_id": "wf_504_126_63_015__test_20240408_20240708"
+    },
+    {
+      "case_id": "wf_504_126_63_016__test_20240709_20241004::chosen_10",
+      "experiment_id": "075a83e568fc",
+      "experiment_root": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/wf_504_126_63_016__test_20240709_20241004/chosen_10/075a83e568fc",
+      "synthetic_dataset_id": "500path",
+      "ticker_group": "chosen_10",
+      "tickers": [
+        "AAPL",
+        "AMGN",
+        "CRM",
+        "CSCO",
+        "IBM",
+        "INTC",
+        "MSFT",
+        "NKE",
+        "VZ",
+        "WMT"
+      ],
+      "window_id": "wf_504_126_63_016__test_20240709_20241004"
+    },
+    {
+      "case_id": "wf_504_126_63_017__test_20241007_20241231::chosen_10",
+      "experiment_id": "b41858b15608",
+      "experiment_root": "/mnt/sda/karla1212/FinRL_Exp_storage/results/ppo_synthetic_vs_real/full/wf_504_126_63_017__test_20241007_20241231/chosen_10/b41858b15608",
+      "synthetic_dataset_id": "500path",
+      "ticker_group": "chosen_10",
+      "tickers": [
+        "AAPL",
+        "AMGN",
+        "CRM",
+        "CSCO",
+        "IBM",
+        "INTC",
+        "MSFT",
+        "NKE",
+        "VZ",
+        "WMT"
+      ],
+      "window_id": "wf_504_126_63_017__test_20241007_20241231"
+    }
+  ]
+}

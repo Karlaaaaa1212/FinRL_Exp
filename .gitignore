@@ -159,5 +159,20 @@ venv/
 # machine (no trailing slash -- gitignore's dir-only match skips symlinks).
 # Generated synthetic data is regenerated / downloaded, not versioned here.
 results
+!results/
+results/*
+!results/ppo_synthetic_vs_real/
+results/ppo_synthetic_vs_real/*
+!results/ppo_synthetic_vs_real/full/
+results/ppo_synthetic_vs_real/full/*
+!results/ppo_synthetic_vs_real/full/suites/
+results/ppo_synthetic_vs_real/full/suites/*
+# Precomputed report for the notebooks/compare_500path_synthetic_models.ipynb
+# walk-forward run (windows 008-017) -- lets teammates see the charts right
+# after cloning instead of waiting ~20h to retrain. Trained PPO model weights
+# (results/ppo_synthetic_vs_real/train_cache/) are NOT included -- too big for git.
+!results/ppo_synthetic_vs_real/full/suites/164918ad1d18/
+!results/ppo_synthetic_vs_real/full/suites/164918ad1d18/**
+
 logs
 data/synthetic/
